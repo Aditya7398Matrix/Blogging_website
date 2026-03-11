@@ -1,0 +1,104 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%@page import ="java.sql.*" %>
+<%@ page import="com.tech.blog.helper.Connectionprovide" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<link rel="stylesheet" href="css/NewFile.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+.banner-background {
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  color: white;
+  clip-path: polygon(50% 0%, 99% 0, 100% 85%, 1% 94%, 0 0);
+  
+  
+}
+</style>
+</head>
+
+<body>
+<!--Navbar section-->
+<%@include file="Normal_navbar.jsp"%>
+<!-- banner -->
+<div class="container-fluid p-0 m-0">
+
+<div class="jumbotron text-black banner-background">
+<div class="container"></div>
+<h3 class="display-2"> Welcome To Blog</h3>
+<p> <span class="fa fa-terminal"></span>Talk is cheap. Show me the code. Innovation doesn’t come from endless discussion—it comes from building, experimenting, and learning by doing.” – Linus Torvalds</p>
+<p> <span class="fa fa-terminal"></span>“Your most unhappy customers are your greatest source of learning. Every complaint is an opportunity to improve your software and yourself.” – Bill Gates</p>
+<button class="btn btn-primary"><span class="fa fa-user-plus"></span>Start !its Free </button>
+<a href="Login.jsp"class="btn btn-primary"><span class="fa fa-user-circle-o fa-spin"></span>Login</a>
+</div>
+</div>
+</div>
+<div class="container">
+<div class="row mb-3">
+<div class="col-md-4">
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Java Programming Language </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary text-black">Read More</a>
+  </div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Java Programming Language </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary text-black">Read More</a>
+  </div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Java Programming Language </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary text-black">Read More</a>
+  </div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Java Programming Language </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary text-black">Read More</a>
+  </div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Java Programming Language </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary text-black">Read More</a>
+  </div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Java Programming Language </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary text-black">Read More</a>
+  </div>
+</div>
+</div>
+</div>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+<script src="JS/Myjs.js"></script>
+</body>
+</html>
